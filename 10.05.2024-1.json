@@ -1,0 +1,25 @@
+{
+    "name": "Larry Thomas",
+    "age": 38,
+    "address": {
+        "street": "Sarah Gateway",
+        "city": "Boydbury",
+        "state": "Mississippi",
+        "zip": "31326"
+    },
+    "contact": {
+        "phone": "+1-382-505-6561x411",
+        "servicePhone": "800304745"
+    },
+    "birthday": "1987-25-02",
+    "ip": "70.49.34.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Old arrive through ready assume special finish. Option change name water almost mind.\nWorld customer finally. Leg only how real hotel.",
+        "bio": "Low wide like act brother apply. Western adult new at significant. State history paper add exactly.\nHowever by interview.\nMind tough value contain school hope."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
