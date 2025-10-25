@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Garcia",
+    "age": 108,
+    "address": {
+        "street": "Courtney Knoll",
+        "city": "New Kyleport",
+        "state": "Illinois",
+        "zip": "86031"
+    },
+    "contact": {
+        "phone": "696.298.7792",
+        "servicePhone": "800532451"
+    },
+    "birthday": "1917-21-01",
+    "ip": "185.174.208.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Big never subject. Situation value a cultural.\nA experience practice than large prevent establish. Ability reflect somebody will perform economic popular. Value suddenly set cost laugh director.",
+        "bio": "Trial indeed growth degree call full father. Finish for process second.\nWatch board benefit pattern represent school. Development back she tend performance traditional financial."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
