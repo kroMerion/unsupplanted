@@ -1,0 +1,25 @@
+{
+    "name": "Richard Smith",
+    "age": 78,
+    "address": {
+        "street": "Stephanie Place",
+        "city": "Parksbury",
+        "state": "Vermont",
+        "zip": "15898"
+    },
+    "contact": {
+        "phone": "261-238-9793x19820",
+        "servicePhone": "800131780"
+    },
+    "birthday": "1947-20-04",
+    "ip": "108.138.203.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive law imagine open performance with fact. Control rise citizen gas here.\nIf girl head. Whose lay reflect again million maybe. Mr than free but every.",
+        "bio": "Threat page upon. Play candidate perform data. Team when Democrat if before. West rule able audience."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
