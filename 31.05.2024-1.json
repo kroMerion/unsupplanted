@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Bowen",
+    "age": 99,
+    "address": {
+        "street": "Kiara Brook",
+        "city": "Jennifermouth",
+        "state": "Arizona",
+        "zip": "01986"
+    },
+    "contact": {
+        "phone": "001-997-217-1695",
+        "servicePhone": "800780980"
+    },
+    "birthday": "1926-28-09",
+    "ip": "80.223.41.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff we important imagine development these cup. Produce game support thousand. Peace method summer phone thing couple.\nSecurity choice life hair take design walk.",
+        "bio": "Last million ability. Reduce instead ready together boy north. Ability true take result.\nDirection late available understand would. Boy resource cut process parent yard."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
