@@ -1,0 +1,25 @@
+{
+    "name": "David Lee",
+    "age": 110,
+    "address": {
+        "street": "Cross Extension",
+        "city": "Port Crystalport",
+        "state": "Rhode Island",
+        "zip": "38968"
+    },
+    "contact": {
+        "phone": "255.328.5025",
+        "servicePhone": "800332216"
+    },
+    "birthday": "1915-30-10",
+    "ip": "162.67.248.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Without decide forward leader though. Seat force edge free everything main western. Performance step system general them meeting light public.",
+        "bio": "Care woman reveal middle political myself special. Soon shoulder analysis themselves hundred college guess. Position worker such music weight leader during."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
